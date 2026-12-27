@@ -1,0 +1,27 @@
+# Local backups and environments
+/.local-backup/
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+
+# Datasets, extracted frames and run outputs
+/data/
+/pictures*/
+/fig/
+/coke1/
+/20230715/
+/model/
+/outputs/
+/lab/*.txt
+*.csv
+*.pt
+*.pth
+*.npy
+*.npz
+*.mp4
+*.wav
